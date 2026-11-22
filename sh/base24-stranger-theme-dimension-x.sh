@@ -5,6 +5,6 @@
 
 export FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS"\
 " --color=bg:#1e1a1a,fg:#e8d5d5,hl:#ff6b6b"\
-" --color=bg+:#523535,fg+:#e8d5d5,hl+:#dac6bd"\
-" --color=info:#e496fb,border:#c678dd,prompt:#8b7355"\
-" --color=pointer:#1e1a1a,marker:#ff73c8,spinner:#ff73c8,header:#ff55aa"
+" --color=bg+:#523535,fg+:#e8d5d5,hl+:#efb884"\
+" --color=info:#e496fb,border:#c678dd,prompt:#8fae7e"\
+" --color=pointer:#1e1a1a,marker:#ff8989,spinner:#ff8989,header:#ff6b6b"

@@ -4,6 +4,6 @@
 # Template author: Tinted Theming (https://github.com/tinted-theming)
 
 export FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS"\
-" --color=bg+:#2c322c,bg:#181e18,spinner:#81a2be,hl:#b294bb"\
-" --color=fg:#c5c5c5,header:#b294bb,info:#f0c674,pointer:#81a2be"\
-" --color=marker:#81a2be,fg+:#ffffff,prompt:#f0c674,hl+:#b294bb"
+" --color=bg+:#2c322c,bg:#181e18,spinner:#8abeb7,hl:#81a2be"\
+" --color=fg:#c5c5c5,header:#81a2be,info:#f0c674,pointer:#8abeb7"\
+" --color=marker:#8abeb7,fg+:#ffffff,prompt:#f0c674,hl+:#81a2be"

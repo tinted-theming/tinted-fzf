@@ -1,9 +1,9 @@
 # Scheme name: Penumbra Dark
 # Scheme system: base16
-# Scheme author: Zachary Weiss (https://github.com/zacharyweiss)
+# Scheme author: Neal McKee (https://github.com/nealmckee/penumbra)
 # Template author: Tinted Theming (https://github.com/tinted-theming)
 
 export FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS"\
-" --color=bg+:#303338,bg:#24272b,spinner:#00a2af,hl:#5794d0"\
-" --color=fg:#8f8f8f,header:#5794d0,info:#8d9741,pointer:#00a2af"\
-" --color=marker:#00a2af,fg+:#fff7ed,prompt:#8d9741,hl+:#5794d0"
+" --color=bg+:#383a3d,bg:#2c2e31,spinner:#008986,hl:#0081b4"\
+" --color=fg:#777879,header:#0081b4,info:#948a1d,pointer:#008986"\
+" --color=marker:#008986,fg+:#b4b1ad,prompt:#948a1d,hl+:#0081b4"

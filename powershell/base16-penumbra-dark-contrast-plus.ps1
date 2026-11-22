@@ -1,10 +1,10 @@
 # Scheme name: Penumbra Dark Contrast Plus
 # Scheme system: base16
-# Scheme author: Zachary Weiss (https://github.com/zacharyweiss)
+# Scheme author: Neal McKee (https://github.com/nealmckee/penumbra)
 # Template author: Tinted Theming (https://github.com/tinted-theming)
 
 $ENV:FZF_DEFAULT_OPTS=@"
---color=bg+:#24272b,bg:#181b1f,spinner:#00b3c2,hl:#61a3e6
---color=fg:#9e9e9e,header:#61a3e6,info:#9ca748,pointer:#00b3c2
---color=marker:#00b3c2,fg+:#fff7ed,prompt:#9ca748,hl+:#61a3e6
+--color=bg+:#292b30,bg:#1d2024,spinner:#009894,hl:#008fc6
+--color=fg:#7f7f81,header:#008fc6,info:#a39720,pointer:#009894
+--color=marker:#009894,fg+:#bab8b4,prompt:#a39720,hl+:#008fc6
 "@

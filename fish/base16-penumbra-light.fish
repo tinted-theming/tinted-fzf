@@ -1,24 +1,24 @@
 # Scheme name: Penumbra Light
 # Scheme system: base16
-# Scheme author: Zachary Weiss (https://github.com/zacharyweiss)
+# Scheme author: Neal McKee (https://github.com/nealmckee/penumbra)
 # Template author: Tinted Theming (https://github.com/tinted-theming)
 
-set -l color00 '#fffdfb'
-set -l color01 '#fff7ed'
-set -l color02 '#f2e6d4'
-set -l color03 '#bebebe'
-set -l color04 '#8f8f8f'
-set -l color05 '#636363'
-set -l color06 '#303338'
-set -l color07 '#24272b'
-set -l color08 '#ca736c'
-set -l color09 '#ba823a'
-set -l color0A '#8d9741'
-set -l color0B '#47a477'
-set -l color0C '#00a2af'
-set -l color0D '#5794d0'
-set -l color0E '#9481cc'
-set -l color0F '#bc73a4'
+set -l color00 '#efe8dd'
+set -l color01 '#dfd9d0'
+set -l color02 '#d1ccc5'
+set -l color03 '#b4b1ad'
+set -l color04 '#a19f9d'
+set -l color05 '#8b8b8b'
+set -l color06 '#5e6063'
+set -l color07 '#2c2e31'
+set -l color08 '#bb626b'
+set -l color09 '#b4763e'
+set -l color0A '#958a1c'
+set -l color0B '#509259'
+set -l color0C '#008a87'
+set -l color0D '#0082b5'
+set -l color0E '#7177b0'
+set -l color0F '#9d68a2'
 
 set -l FZF_NON_COLOR_OPTS
 

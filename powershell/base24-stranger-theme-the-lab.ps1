@@ -6,6 +6,6 @@
 $ENV:FZF_DEFAULT_OPTS=@"
 --color=bg:#1a1d26,fg:#e0e5ec,hl:#ff851b
 --color=bg+:#3c3f48,fg+:#4cea5e,hl+:#fffa1e
---color=info:#7fdbff,border:#7fdbff,prompt:#2ecc40
---color=pointer:#b10dc9,marker:#ff5f54,spinner:#ff5f54,header:#ff4136
+--color=info:#b10dc9,border:#b10dc9,prompt:#2ecc40
+--color=pointer:#7fdbff,marker:#ff5f54,spinner:#ff5f54,header:#ff4136
 "@

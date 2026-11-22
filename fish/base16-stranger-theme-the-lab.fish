@@ -16,8 +16,8 @@ set -l color09 '#ff851b'
 set -l color0A '#ffdc00'
 set -l color0B '#2ecc40'
 set -l color0C '#39cccc'
-set -l color0D '#b10dc9'
-set -l color0E '#7fdbff'
+set -l color0D '#7fdbff'
+set -l color0E '#b10dc9'
 set -l color0F '#d75d00'
 
 set -l FZF_NON_COLOR_OPTS
